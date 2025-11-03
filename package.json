@@ -1,0 +1,61 @@
+{
+  "name": "github-spec-kit-editor",
+  "version": "1.0.0",
+  "description": "Universal web-based specification viewer and editor for GitHub Spec Kit projects. Enables collaborative review, inline commenting, and version control for specification-driven development (SDD) workflows.",
+  "private": false,
+  "author": "dbbuilder Team <support@dbbuilder.io>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dbbuilder/github-spec-kit-editor.git"
+  },
+  "homepage": "https://github.com/dbbuilder/github-spec-kit-editor#readme",
+  "bugs": {
+    "url": "https://github.com/dbbuilder/github-spec-kit-editor/issues"
+  },
+  "keywords": [
+    "specification",
+    "markdown",
+    "github",
+    "spec-kit",
+    "sdd",
+    "specification-driven-development",
+    "collaborative-editing",
+    "documentation",
+    "viewer",
+    "editor",
+    "nextjs",
+    "vercel"
+  ],
+  "scripts": {
+    "dev": "next dev -p 3001",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tailwindcss/typography": "^0.5.19",
+    "gray-matter": "^4.0.3",
+    "next": "14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^9.0.1",
+    "remark-gfm": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "autoprefixer": "^10.0.1",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.15",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}

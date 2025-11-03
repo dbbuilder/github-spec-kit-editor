@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --nsq-navy: #100645;
+  --nsq-yellow: #FFB800;
+  --nsq-light-bg: #F9FAFE;
+}
+
+body {
+  @apply bg-nsq-light-bg text-gray-900;
+}
+
+/* Markdown content styling */
+.markdown-content {
+  @apply prose prose-slate max-w-none;
+}
+
+.markdown-content h1 {
+  @apply text-3xl font-bold text-nsq-navy border-b-2 border-nsq-yellow pb-2 mb-4;
+}
+
+.markdown-content h2 {
+  @apply text-2xl font-bold text-nsq-navy mt-8 mb-4;
+}
+
+.markdown-content h3 {
+  @apply text-xl font-semibold text-nsq-navy mt-6 mb-3;
+}
+
+.markdown-content p {
+  @apply text-gray-700 leading-relaxed mb-4;
+}
+
+.markdown-content ul, .markdown-content ol {
+  @apply ml-6 mb-4;
+}
+
+.markdown-content li {
+  @apply mb-2;
+}
+
+.markdown-content code {
+  @apply bg-gray-100 px-1 py-0.5 rounded text-sm font-mono text-gray-800;
+}
+
+.markdown-content pre {
+  @apply bg-gray-900 text-gray-100 p-4 rounded-lg overflow-x-auto mb-4;
+}
+
+.markdown-content pre code {
+  @apply bg-transparent p-0 text-gray-100;
+}
+
+.markdown-content table {
+  @apply w-full border-collapse mb-4;
+}
+
+.markdown-content th {
+  @apply bg-nsq-navy text-white px-4 py-2 text-left;
+}
+
+.markdown-content td {
+  @apply border border-gray-300 px-4 py-2;
+}
+
+.markdown-content blockquote {
+  @apply border-l-4 border-nsq-yellow bg-yellow-50 pl-4 py-2 my-4 italic;
+}
+
+/* Line numbers for markdown */
+.line-number {
+  @apply inline-block w-12 text-right text-gray-400 select-none mr-4 hover:text-nsq-yellow cursor-pointer;
+}
+
+.line-content {
+  @apply inline-block;
+}
+
+.line-with-comment {
+  @apply bg-yellow-50 border-l-4 border-nsq-yellow;
+}
+
+/* Comment indicator */
+.comment-indicator {
+  @apply inline-block w-6 h-6 bg-nsq-yellow rounded-full text-white text-xs flex items-center justify-center ml-2 cursor-pointer;
+}
